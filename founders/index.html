@@ -45,6 +45,8 @@ textarea.df-input{resize:vertical}
   section#top{padding-top:100px!important}
   [style*="grid-template-columns"]{grid-template-columns:1fr!important;gap:22px!important}
   [style*="grid-template-columns"][style*="gap:1px"]{gap:1px!important}
+  .how-stats{grid-template-columns:1fr 1fr!important}
+  .how-stats [style*="font-size:52px"]{font-size:34px!important}
   [style*="grid-template-columns:64px 1fr 108px"]{grid-template-columns:40px 1fr auto!important;gap:12px!important}
   [style*="display:flex"][style*="space-between"]{flex-wrap:wrap}
   #impact-teaser>div{flex-direction:column;align-items:flex-start!important;padding:26px 22px!important}
@@ -188,17 +190,24 @@ textarea.df-input{resize:vertical}
 
 <section id="how" style="padding:118px 32px;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
 <div style="max-width:1240px;margin:0 auto">
-<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">04 — The Process</div>
-<div style="display:grid;grid-template-columns:1fr 1.2fr;gap:70px;margin-top:44px;align-items:start">
-<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Four weeks, <span style="font-style:italic;color:var(--clay)">five conversations,</span> no theater.</h2>
-<div style="display:flex;flex-direction:column">
-<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">1</div><div><h3 style="font-size:17px;font-weight:600">Apply</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Three screens. Product link, your industry, your unfair knowledge. No deck required.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">2 min</div></div>
-<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">2</div><div><h3 style="font-size:17px;font-weight:600">Community input</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">We ask the LaFamilia network what they already know about you or the business you're building. Community and reputation are a signal.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 1</div></div>
-<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">3</div><div><h3 style="font-size:17px;font-weight:600">Two calls with a GP</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Both scheduled around your job, evenings and weekends included. Product walkthrough, then terms.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 2</div></div>
-<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">4</div><div><h3 style="font-size:17px;font-weight:600">Decision</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">A yes or a specific no with the reason. We don't leave founders in a maybe.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 3</div></div>
-<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">5</div><div><h3 style="font-size:17px;font-weight:600">Wired, then 3 months quiet</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Funds land, the grace period starts, and we get out of your way until you ask for something.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 4</div></div>
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">04 · The Process</div>
+<div style="display:grid;grid-template-columns:1fr 1.2fr;gap:70px;margin-top:44px;align-items:end">
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Short process. <span style="font-style:italic;color:var(--clay)">Clear answer.</span></h2>
+<p style="font-size:17px;line-height:1.6;color:var(--mut)">From your first call to a yes or no in three weeks or less<a href="#how-note" style="color:var(--clay)">*</a>. Calls fit around your job, and we do most of the work.</p>
 </div>
+<div class="how-stats" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:48px">
+<div style="background:var(--cream);padding:30px 26px"><div style="font-family:var(--serif);font-size:52px;line-height:1">2 min</div><div style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:10px">to join the waitlist. No deck.</div></div>
+<div style="background:var(--cream);padding:30px 26px"><div style="font-family:var(--serif);font-size:52px;line-height:1">2 calls</div><div style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:10px">with a GP, evenings and weekends included.</div></div>
+<div style="background:var(--cream);padding:30px 26px"><div style="font-family:var(--serif);font-size:52px;line-height:1;color:var(--clay)">≤3 wks</div><div style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:10px">to a yes, or a specific no with the reason.</div></div>
+<div style="background:var(--ink);color:var(--cream);padding:30px 26px"><div style="font-family:var(--serif);font-size:52px;line-height:1;font-style:italic">3 mo</div><div style="font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.75);margin-top:10px">with nothing owed once funds land.</div></div>
 </div>
+<div class="how-track" style="display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px">
+<div style="border-top:2px solid var(--clay);padding-top:16px"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay)">You · 2 min</div><h3 style="font-size:17px;font-weight:600;margin-top:8px">Join the waitlist</h3><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:6px">Your product, your industry, your unfair knowledge.</p></div>
+<div style="border-top:2px solid var(--clay);padding-top:16px"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay)">You · ~1 hour total</div><h3 style="font-size:17px;font-weight:600;margin-top:8px">Two calls with a GP</h3><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:6px">A product walkthrough, then terms. Meanwhile we ask the LaFamilia network about you. Nothing extra on your end.</p></div>
+<div style="border-top:2px solid var(--rule);padding-top:16px"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)">Us · by week 3</div><h3 style="font-size:17px;font-weight:600;margin-top:8px">A clear answer</h3><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:6px">Yes, or a specific no with the reason. We don't leave founders in a maybe.</p></div>
+<div style="border-top:2px solid var(--rule);padding-top:16px"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)">Us · then quiet</div><h3 style="font-size:17px;font-weight:600;margin-top:8px">Funded</h3><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:6px">Funds land, your grace period starts, and we stay out of your way until you need us.</p></div>
+</div>
+<p id="how-note" style="font-size:13.5px;line-height:1.6;color:var(--mut);margin-top:40px;padding-top:18px;border-top:1px solid var(--rule);max-width:52em">* Our first cohort hasn't opened yet. Joining the waitlist saves your spot, and we'll email you when we start scheduling calls. The three-week clock starts with your first call.</p>
 </div>
 </section>
 
@@ -285,7 +294,7 @@ textarea.df-input{resize:vertical}
 <div id="applySubmittedPanel" style="display:none;padding:20px 0">
 <div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">You&#39;re on the list</div>
 <div style="font-family:var(--serif);font-size:38px;line-height:1.1;margin-top:12px">Thanks, <span id="thanksName"></span>.</div>
-<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">A GP reads it within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job, evenings and weekends included.</p>
+<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">Our first cohort hasn&#39;t opened yet. We&#39;ll email you at <span id="thanksEmail" style="color:#00B993"></span> when we start scheduling calls.</p>
 <button id="resetFormBtn" style="margin-top:22px;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:12px 18px;border-radius:2px;font-size:14.5px;cursor:pointer">Submit another</button>
 </div>
 

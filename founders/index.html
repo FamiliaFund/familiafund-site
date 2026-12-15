@@ -47,7 +47,7 @@ textarea.df-input{resize:vertical}
 <a href="#how" style="color:var(--mut)">04 Process</a>
 <a href="#fit" style="color:var(--mut)">05 Fit Check</a>
 <a href="#faq" style="color:var(--mut)">06 FAQ</a>
-<a href="./FamiliaFund Impact.html" style="color:var(--mut)">Impact</a>
+<a href="/" style="color:var(--mut)">Impact</a>
 </div>
 <a href="#apply" class="btn-invert" style="font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:2px">Apply</a>
 </div>
@@ -259,9 +259,9 @@ textarea.df-input{resize:vertical}
 </div>
 
 <div id="applySubmittedPanel" style="display:none;padding:20px 0">
-<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">Application received</div>
+<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">One last step</div>
 <div style="font-family:var(--serif);font-size:38px;line-height:1.1;margin-top:12px">Thanks, <span id="thanksName"></span>.</div>
-<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">A GP reads this within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job — evenings and weekends included.</p>
+<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">Your email app just opened with your application to hola@familiafund.vc. Hit send to finish. If it did not open, email us at hola@familiafund.vc. Once it arrives, a GP reads it within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job, evenings and weekends included.</p>
 <button id="resetFormBtn" style="margin-top:22px;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:12px 18px;border-radius:2px;font-size:14.5px;cursor:pointer">Submit another</button>
 </div>
 
@@ -304,7 +304,7 @@ textarea.df-input{resize:vertical}
 <div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay)">For funders &amp; partners</div>
 <h3 style="font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-top:10px;max-width:26em">Why the mission and the model are the same bet.</h3>
 </div>
-<a href="./FamiliaFund Impact.html" class="btn-impact" style="display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:16px 22px;border-radius:3px;white-space:nowrap">See the impact case <span>→</span></a>
+<a href="/" class="btn-impact" style="display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:16px 22px;border-radius:3px;white-space:nowrap">See the impact case <span>→</span></a>
 </div>
 </section>
 
@@ -517,6 +517,10 @@ textarea.df-input{resize:vertical}
   nextBtn.addEventListener('click', () => {
     if (!validateStep()) return;
     if (step === 3) {
+      const LABELS = {name:'Name',email:'Email',company:'Company',location:'Location',industry:'Industry',url:'Website',expertise:'Expertise',ai:'AI use',mrr:'MRR',employed:'Employed',team:'Team',use:'Use of funds'};
+      const bodyTxt = ALL_FIELDS.map(k => (LABELS[k] || k) + ': ' + (form[k] || '')).join('\n');
+      const subj = 'FamiliaFund founder application: ' + (form.company || form.name || '');
+      window.location.href = 'mailto:hola@familiafund.vc?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(bodyTxt);
       const firstName = (form.name || '').trim().split(' ')[0];
       thanksNameEl.textContent = firstName;
       thanksEmailEl.textContent = form.email || '';

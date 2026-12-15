@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head><link rel="icon" href="../favicon.svg" type="image/svg+xml">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FamiliaFund | For Founders</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000000;--cream:#FFFFFF;--paper:#F7F7F7;--clay:#00B993;--deep:#018B5E;--rule:rgba(0,0,0,.12);--mut:rgba(0,0,0,.58);--serif:"Instrument Serif",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--clay);text-decoration:none}
+a:hover{color:var(--deep)}
+h1,h2,h3,h4,p{margin:0}
+input,select,textarea,button{font:inherit;color:inherit}
+summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+
+.btn-invert:hover{background:var(--clay) !important}
+.btn-outline:hover{border-color:var(--ink) !important}
+.btn-reset:hover{color:var(--clay) !important}
+.btn-cta:hover{background:var(--deep) !important}
+.btn-next:hover{background:var(--deep) !important}
+.btn-impact:hover{background:var(--clay) !important}
+
+.fit-btn{flex:1;padding:12px 14px;border-radius:2px;font-size:14.5px;font-weight:500;cursor:pointer;transition:all .15s}
+
+.df-label{font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.55);display:block;margin-bottom:8px}
+.df-input{width:100%;padding:13px 14px;border-radius:2px;background:rgba(255,255,255,.06);color:#FFFFFF;font-size:15px;font-family:inherit;outline:none;border:1px solid rgba(255,255,255,.22)}
+.df-input::placeholder{color:rgba(255,255,255,.35)}
+textarea.df-input{resize:vertical}
+.df-err{font-family:var(--mono);font-size:10.5px;color:#00B993;margin-top:6px;display:none}
+</style>
+</head>
+<body>
+
+<div style="position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(243,239,229,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)">
+<div style="max-width:1240px;margin:0 auto;padding:0 32px;height:62px;display:flex;align-items:center;gap:32px">
+<a href="#top" style="display:flex;align-items:center;gap:9px;font-family:var(--serif);font-size:21px;letter-spacing:-.01em;color:var(--ink)"><img src="../images/familiafund-logo-black.png" alt="FamiliaFund" style="height:31px;width:auto;object-fit:contain;transform:scaleX(1.04);transform-origin:left center"></a>
+<div style="flex:1;display:flex;gap:26px;font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase">
+<a href="#instrument" style="color:var(--mut)">01 Instrument</a>
+<a href="#why-now" style="color:var(--mut)">02 Why Now</a>
+<a href="#who" style="color:var(--mut)">03 Who We Back</a>
+<a href="#how" style="color:var(--mut)">04 Process</a>
+<a href="#fit" style="color:var(--mut)">05 Fit Check</a>
+<a href="#faq" style="color:var(--mut)">06 FAQ</a>
+<a href="./FamiliaFund Impact.html" style="color:var(--mut)">Impact</a>
+</div>
+<a href="#apply" class="btn-invert" style="font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:2px">Apply</a>
+</div>
+</div>
+
+<section id="top" style="padding:150px 32px 0">
+<div style="max-width:1240px;margin:0 auto">
+<div style="display:flex;align-items:baseline;gap:14px;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:26px;border-bottom:1px solid var(--rule)">
+<span style="color:var(--clay)">familiafund.vc</span><span>For Founders</span><span style="margin-left:auto">$25K–$100K · Recoverable SAFE</span>
+</div>
+<h1 style="font-family:var(--serif);font-weight:400;font-size:clamp(50px,6.6vw,104px);line-height:.98;letter-spacing:-.025em;margin:44px 0 0;max-width:15em;text-wrap:pretty">Capital built for the company you're already building <span style="font-style:italic;color:var(--clay)">on nights and weekends.</span></h1>
+<div style="display:grid;grid-template-columns:1.15fr 1fr;gap:70px;margin:52px 0 0;align-items:end">
+<p style="font-size:21px;line-height:1.5;color:var(--mut);max-width:34em;text-wrap:pretty">Checks up to $100K, no board seat, and no expectation that you quit your job to earn it. You built with domain expertise and AI leverage before anyone funded you. The check doesn't change what you're building. It changes how fast.</p>
+<div style="display:flex;flex-direction:column;gap:12px">
+<a href="#fit" class="btn-invert" style="display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--ink);color:var(--paper);padding:20px 24px;border-radius:3px;font-size:16px;font-weight:500"><span>Check your fit in 6 questions</span><span style="font-family:var(--mono);font-size:12px;opacity:.7">→</span></a>
+<a href="#instrument" class="btn-outline" style="display:flex;align-items:center;justify-content:space-between;gap:16px;border:1px solid var(--rule);color:var(--ink);padding:20px 24px;border-radius:3px;font-size:16px;font-weight:500;background:transparent"><span>See how the Recoverable SAFE works</span><span style="font-family:var(--mono);font-size:12px;color:var(--mut)">→</span></a>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin:74px 0 0">
+<div style="background:var(--cream);padding:26px 24px 24px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)">CHECKS UP TO</div><div style="font-family:var(--serif);font-size:52px;line-height:1;margin:12px 0 8px">$100K</div><div style="font-size:13.5px;color:var(--mut);line-height:1.45">Wired in weeks, not quarters.</div></div>
+<div style="background:var(--cream);padding:26px 24px 24px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)">COMMITMENT TRIGGER</div><div style="font-family:var(--serif);font-size:52px;line-height:1;margin:12px 0 8px">10%<span style="font-size: 24px; color: var(--mut);">/mo</span></div><div style="font-size:13.5px;color:var(--mut);line-height:1.45">Of what you earn from work, pausable in lean months.</div></div>
+<div style="background:var(--cream);padding:26px 24px 24px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)">OUR ENDING EQUITY</div><div style="font-family:var(--serif);font-size:52px;line-height:1;margin:12px 0 8px">&lt;3%</div><div style="font-size:13.5px;color:var(--mut);line-height:1.45">As founders contribute income back, our position steps down, not up.</div></div>
+<div style="background:var(--clay);color:var(--paper);padding:26px 24px 24px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.75">Day job</div><div style="font-family:var(--serif);font-size:52px;line-height:1;margin:12px 0 8px;font-style:italic">Keep it</div><div style="font-size:13.5px;opacity:.85;line-height:1.45">A feature of the profile, not a flaw.</div></div>
+</div>
+</div>
+</section>
+
+<section id="instrument" style="padding:120px 32px;margin-top:110px;background:var(--ink);color:var(--paper)">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5);padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.16)">01 — The Instrument</div>
+<div style="display:grid;grid-template-columns:1.1fr 1fr;gap:70px;margin:46px 0 0;align-items:start">
+<div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.4vw,64px);line-height:1.03;letter-spacing:-.02em">Not a grant. Not a seed round.&nbsp;<br><span style="font-style: italic; color: rgb(0, 185, 147);">Something better.</span></h2>
+<p style="font-size:18.5px;line-height:1.55;color:rgba(255,255,255,.72);margin-top:26px;max-width:32em;text-wrap:pretty">Traditional seed asks you to go all-in before you have proof, then prices your company at its most fragile moment. The Recoverable SAFE does the opposite: it funds the build now, asks nothing unless you're earning a real salary, and is designed so you keep your company instead of signing it away.</p>
+<div style="display:flex;flex-direction:column;margin-top:38px;border-top:1px solid rgba(255,255,255,.16)">
+<div style="display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#00B993">Grace</div><div style="font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82)">Three months of nothing owed. Ship, hire your first contractor, find the wedge.</div></div>
+<div style="display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#00B993">Trigger</div><div style="font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82)">The Founder Commitment activates only in months you clear a minimum annual income threshold. Defer your payments flexibly.</div></div>
+<div style="display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#00B993">Cap</div><div style="font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82)">1.5× the check, over a 60-month term. There is no upside participation beyond it.</div></div>
+<div style="display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.16)"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#00B993">Ratchet</div><div style="font-size:15.5px;line-height:1.5;color:rgba(255,255,255,.82)">In an institutional seed round you'd give up mid-teens ownership permanently. With the Recoverable SAFE, our stake is designed to wind down to under 3% over the life of the instrument, so you keep the company you built.</div></div>
+</div>
+</div>
+
+<div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:4px;padding:30px">
+<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px"><div style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#00B993">COMMITMENT SIMULATOR</div><div style="font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.45)">Illustrative</div></div>
+
+<div style="margin-top:26px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><label style="font-size:14px;color:rgba(255,255,255,.72)">Check size</label><span id="checkLabel" style="font-family:var(--serif);font-size:26px"></span></div>
+<input id="checkRange" type="range" min="25000" max="100000" step="5000" value="75000" style="width:100%;margin-top:12px;accent-color:#00B993">
+</div>
+<div style="margin-top:22px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><label style="font-size:14px;color:rgba(255,255,255,.72)">Your monthly income</label><span id="mrrLabel" style="font-family:var(--serif);font-size:26px"></span></div>
+<input id="mrrRange" type="range" min="0" max="80000" step="1000" value="25000" style="width:100%;margin-top:12px;accent-color:#00B993">
+</div>
+
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.16);margin-top:28px">
+<div style="background:#111111;padding:18px 20px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5)">You pay this month</div><div id="payLabel" style="font-family:var(--serif);font-size:34px;line-height:1.1;margin-top:8px"></div></div>
+<div style="background:#111111;padding:18px 20px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5)">Time to full repayment</div><div id="monthsLabel" style="font-family:var(--serif);font-size:34px;line-height:1.1;margin-top:8px"></div></div>
+<div style="background:#111111;padding:18px 20px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5)">Total repaid (1.5× cap)</div><div id="totalLabel" style="font-family:var(--serif);font-size:34px;line-height:1.1;margin-top:8px"></div></div>
+<div style="background:#111111;padding:18px 20px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5)">Our equity when you're done</div><div style="font-family:var(--serif);font-size:34px;line-height:1.1;margin-top:8px;color:#00B993">2.5%</div></div>
+</div>
+<p id="simNote" style="font-size:13px;line-height:1.55;color:rgba(255,255,255,.6);margin-top:18px"></p>
+<div style="margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)">
+<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)"><span>Equity ratchet 15% → 2.5%</span><span id="equityLabel"></span></div>
+<div style="height:6px;border-radius:3px;background:rgba(255,255,255,.14);margin-top:10px;overflow:hidden"><div id="ratchetBar" style="height:100%;background:#00B993;width:0%"></div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="why-now" style="padding:118px 32px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">02 — Why Now</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:46px;align-items:start">
+<div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Domain expertise is the moat now. <span style="font-style:italic;color:var(--clay)">Capital isn't.</span></h2>
+<p style="font-size:18px;line-height:1.55;color:var(--mut);margin-top:24px;max-width:32em;text-wrap:pretty">Token costs fell roughly 90% in twelve months. A prototype that took $500K of infrastructure and a team of eight now takes one person who actually understands the industry, a weekend, and a subscription. That inversion is the entire reason this fund exists — and the reason the person best positioned to build in logistics in this new AI-enabled world is the one already employed inside it.</p>
+<p style="font-size:18px;line-height:1.55;color:var(--mut);margin-top:18px;max-width:32em;text-wrap:pretty">What hasn't caught up is the funding. Seed capital still asks for the leap of faith first and the proof second. You've already got the proof.</p>
+</div>
+<div style="border:1px solid var(--rule);background:var(--paper);padding:30px">
+<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)">Cost to prototype a company</div>
+<div style="display:flex;align-items:flex-end;gap:26px;height:190px;margin-top:26px;border-bottom:1px solid var(--rule);padding-bottom:1px">
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font-family:var(--mono);font-size:12px;color:var(--mut)">$500K</div><div style="width:100%;height:170px;background:var(--ink)"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font-family:var(--mono);font-size:12px;color:var(--mut)">~$120K</div><div style="width:100%;height:52px;background:rgba(0,0,0,.4)"></div></div>
+<div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:10px"><div style="font-family:var(--mono);font-size:12px;color:var(--clay);font-weight:500">&lt;$50K</div><div style="width:100%;height:18px;background:var(--clay)"></div></div>
+</div>
+<div style="display:flex;gap:26px;margin-top:10px"><div style="flex:1;text-align:center;font-family:var(--mono);font-size:10.5px;color:var(--mut)">2021</div><div style="flex:1;text-align:center;font-family:var(--mono);font-size:10.5px;color:var(--mut)">2023</div><div style="flex:1;text-align:center;font-family:var(--mono);font-size:10.5px;color:var(--mut)">2025</div></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:28px">
+<div style="background:var(--paper);padding:18px"><div style="font-family:var(--serif);font-size:32px;line-height:1">400K+</div><div style="font-size:13px;color:var(--mut);margin-top:6px;line-height:1.45">Tech roles cut in 2024–26. Senior domain experts, suddenly building.</div></div>
+<div style="background:var(--paper);padding:18px"><div style="font-family:var(--serif);font-size:32px;line-height:1">40</div><div style="font-size:13px;color:var(--mut);margin-top:6px;line-height:1.45">People at Midjourney at ~$500M ARR. Zero venture dollars.</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="who" style="padding:0 32px 118px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">03 — Who We Back</div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em;margin-top:44px;max-width:22em">You started before the money arrived. <span style="font-style:italic;color:var(--clay)">That's the whole signal.</span></h2>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:48px">
+<div style="background:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:var(--clay)">01</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px">Building alongside income</h3><p style="font-size:15px;line-height:1.55;color:var(--mut);margin-top:12px">A corporate job, a big-tech role, or a business you already run. The startup isn't the day job yet, and we don't need it to be.</p></div>
+<div style="background:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:var(--clay)">02</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px">Domain depth, not market research</h3><p style="font-size:15px;line-height:1.55;color:var(--mut);margin-top:12px">You've worked inside the industry you're rebuilding. You don't need customer discovery because you are the customer.</p></div>
+<div style="background:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:var(--clay)">03</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px">Shipping with AI leverage</h3><p style="font-size:15px;line-height:1.55;color:var(--mut);margin-top:12px">A real working product built with modern tooling, by a very small team. Speed is your substitute for headcount.</p></div>
+<div style="background:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:var(--clay)">04</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px">Lean by instinct</h3><p style="font-size:15px;line-height:1.55;color:var(--mut);margin-top:12px">Low burn because that's how you built it, not because an investor told you to. $100K goes further in your hands.</p></div>
+<div style="background:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:var(--clay)">05</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px">Own your distribution</h3><p style="font-size:15px;line-height:1.55;color:var(--mut);margin-top:12px">Direct relationships with the people who pay you. No dependence on a channel you don't control.</p></div>
+<div style="background:var(--ink);color:var(--paper);padding:30px 26px 32px"><div style="font-family:var(--mono);font-size:11px;color:#00B993">06</div><h3 style="font-family:var(--serif);font-size:27px;font-weight:400;line-height:1.15;margin-top:16px;font-style:italic">Don't fit the archetype</h3><p style="font-size:15px;line-height:1.55;color:rgba(255,255,255,.75);margin-top:12px">Any age, any US geography, first thing you've ever built. Not a disqualifier. Usually the signal.</p></div>
+</div>
+<div style="margin-top:36px;padding:30px 34px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<p style="font-family:var(--serif);font-size:clamp(24px,2.6vw,34px);line-height:1.28;letter-spacing:-.01em;max-width:34em;text-wrap:pretty">"A new founder archetype is emerging that doesn't need permission to build and has no time to waste. <span style="font-style:italic;color:var(--clay)">We built this fund for them.</span>"</p>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding:118px 32px;background:var(--paper);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">04 — The Process</div>
+<div style="display:grid;grid-template-columns:1fr 1.2fr;gap:70px;margin-top:44px;align-items:start">
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Four weeks, <span style="font-style:italic;color:var(--clay)">five conversations,</span> no theater.</h2>
+<div style="display:flex;flex-direction:column">
+<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">1</div><div><h3 style="font-size:17px;font-weight:600">Apply</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Three screens. Product link, your industry, your unfair knowledge. No deck required.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">15 min</div></div>
+<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">2</div><div><h3 style="font-size:17px;font-weight:600">Community input</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">We ask the LaFamilia network what they already know about you or the business you're building. Community and reputation are a signal.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 1</div></div>
+<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">3</div><div><h3 style="font-size:17px;font-weight:600">Two calls with a GP</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Both scheduled around your job, evenings and weekends included. Product walkthrough, then terms.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 2</div></div>
+<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">4</div><div><h3 style="font-size:17px;font-weight:600">Decision</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">A yes or a specific no with the reason. We don't leave founders in a maybe.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 3</div></div>
+<div style="display:grid;grid-template-columns:64px 1fr 108px;gap:20px;padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)"><div style="font-family:var(--serif);font-size:34px;line-height:1;color:var(--clay)">5</div><div><h3 style="font-size:17px;font-weight:600">Wired, then 3 months quiet</h3><p style="font-size:15px;line-height:1.5;color:var(--mut);margin-top:6px">Funds land, the grace period starts, and we get out of your way until you ask for something.</p></div><div style="font-family:var(--mono);font-size:11px;color:var(--mut);text-align:right">Week 4</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="fit" style="padding:118px 32px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">05 — Fit Check</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:44px;align-items:start">
+<div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Six questions. <span style="font-style:italic;color:var(--clay)">Straight answer.</span></h2>
+<p style="font-size:18px;line-height:1.55;color:var(--mut);margin-top:22px;max-width:30em">Nothing is stored and nothing is sent. This is the same screen we run internally, so you can tell in ninety seconds whether applying is worth your evening.</p>
+<div style="margin-top:30px;padding:22px 24px;background:var(--paper);border:1px solid var(--rule)">
+<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)">Two hard requirements</div>
+<p style="font-size:15px;line-height:1.5;margin-top:10px">A working product with real users, and a US-based entity or the ability to form one. Everything else is a judgment call we're happy to make in your favor.</p>
+</div>
+</div>
+<div style="border:1px solid var(--rule);background:var(--paper)">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid var(--rule)"><div id="fitAnswered" style="font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)">0 of 6 answered</div><button id="fitReset" class="btn-reset" style="font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;background:none;border:none;color:var(--mut);cursor:pointer;padding:0">Reset</button></div>
+
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Do you have a working product that real people use — not a prototype or a waitlist?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y1" class="fit-btn">Yes</button><button id="n1" class="fit-btn">Not yet</button></div></div>
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Have you worked inside the industry you're building for?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y2" class="fit-btn">Yes</button><button id="n2" class="fit-btn">Not really</button></div></div>
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Are you still employed or drawing income from something else?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y3" class="fit-btn">Yes</button><button id="n3" class="fit-btn">No, full-time on this</button></div></div>
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Are you US-based, or able to form a US entity?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y4" class="fit-btn">Yes</button><button id="n4" class="fit-btn">No</button></div></div>
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Is AI tooling doing real work in how you build or operate?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y5" class="fit-btn">Yes</button><button id="n5" class="fit-btn">Not much</button></div></div>
+<div style="padding:22px 24px;border-bottom:1px solid var(--rule)"><p style="font-size:16px;line-height:1.45">Solo or a small team, with no institutional round raised yet?</p><div style="display:flex;gap:10px;margin-top:14px"><button id="y6" class="fit-btn">Yes</button><button id="n6" class="fit-btn">We've raised institutionally</button></div></div>
+
+<div id="verdictPanel" style="padding:26px 24px;background:#FFFFFF;color:#16120F">
+<div id="verdictKicker" style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;opacity:.7"></div>
+<div id="verdictTitle" style="font-family:var(--serif);font-size:31px;line-height:1.12;margin-top:10px"></div>
+<p id="verdictBody" style="font-size:15px;line-height:1.55;margin-top:10px;opacity:.85"></p>
+<a id="verdictCta" href="#apply" class="btn-cta" style="display:none;margin-top:18px;background:var(--clay);color:#FFFFFF;padding:13px 20px;border-radius:2px;font-size:15px;font-weight:500">Start the application →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="apply" style="padding:118px 32px;background:var(--ink);color:var(--paper)">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.5);padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.16)">06 — Apply</div>
+<div style="display:grid;grid-template-columns:1fr 1.15fr;gap:70px;margin-top:44px;align-items:start">
+<div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.2vw,60px);line-height:1.04;letter-spacing:-.02em">Fifteen minutes. <span style="font-style:italic;color:#00B993">No deck.</span></h2>
+<p style="font-size:18px;line-height:1.55;color:rgba(255,255,255,.72);margin-top:22px;max-width:30em">We read every application ourselves, and you'll hear back either way. If we pass, you'll get the actual reason.</p>
+<div style="margin-top:34px;display:flex;flex-direction:column;gap:14px;font-size:15px;color:rgba(255,255,255,.72)">
+<div style="display:flex;gap:12px"><span style="font-family:var(--mono);font-size:11px;color:#00B993;padding-top:3px">01</span><span>Who you are</span></div>
+<div style="display:flex;gap:12px"><span style="font-family:var(--mono);font-size:11px;color:#00B993;padding-top:3px">02</span><span>What you're building and why you specifically</span></div>
+<div style="display:flex;gap:12px"><span style="font-family:var(--mono);font-size:11px;color:#00B993;padding-top:3px">03</span><span>Traction and how you're set up today</span></div>
+</div>
+</div>
+<div style="background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:4px;padding:30px">
+
+<div id="applyFormPanel">
+<div style="display:flex;gap:8px"><div id="bar1" style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.18)"></div><div id="bar2" style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.18)"></div><div id="bar3" style="flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.18)"></div></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 22px"><div id="stepTitle" style="font-family:var(--serif);font-size:28px"></div><div id="stepIndicator" style="font-family:var(--mono);font-size:11px;color:rgba(255,255,255,.5)"></div></div>
+
+<div id="step1Fields" style="display:flex;flex-direction:column;gap:16px">
+<div><label class="df-label">Full name</label><input id="f_name" class="df-input" placeholder="Ana Reyes"><div id="e_name" class="df-err"></div></div>
+<div><label class="df-label">Email</label><input id="f_email" class="df-input" placeholder="you@company.com"><div id="e_email" class="df-err"></div></div>
+<div><label class="df-label">Company or product name</label><input id="f_company" class="df-input" placeholder="Clinica OS"><div id="e_company" class="df-err"></div></div>
+<div><label class="df-label">Where you are based</label><input id="f_location" class="df-input" placeholder="San Antonio, TX"><div id="e_location" class="df-err"></div></div>
+</div>
+
+<div id="step2Fields" style="display:none;flex-direction:column;gap:16px">
+<div><label class="df-label">Industry you are rebuilding</label><input id="f_industry" class="df-input" placeholder="Dental revenue cycle"><div id="e_industry" class="df-err"></div></div>
+<div><label class="df-label">Live product link</label><input id="f_url" class="df-input" placeholder="https://"><div id="e_url" class="df-err"></div></div>
+<div><label class="df-label">Why you specifically</label><textarea id="f_expertise" class="df-input" rows="3" placeholder="Nine years running billing ops for a 40-clinic group. I have personally fought every claim denial this product handles."></textarea><div id="e_expertise" class="df-err"></div></div>
+<div><label class="df-label">How AI does real work in the build</label><textarea id="f_ai" class="df-input" rows="3" placeholder="The claim-scrub rules are AI-written and AI-reviewed; one engineer maintains what used to take six."></textarea><div id="e_ai" class="df-err"></div></div>
+</div>
+
+<div id="step3Fields" style="display:none;flex-direction:column;gap:16px">
+<div><label class="df-label">Current monthly revenue</label><input id="f_mrr" class="df-input" placeholder="e.g. $4,200 across 11 clinics"><div id="e_mrr" class="df-err"></div></div>
+<div><label class="df-label">Current day job or income source</label><input id="f_employed" class="df-input" placeholder="Director of RCM, Ridgeline Dental — still full-time"><div id="e_employed" class="df-err"></div></div>
+<div><label class="df-label">Team today</label><input id="f_team" class="df-input" placeholder="Me plus one part-time engineer"><div id="e_team" class="df-err"></div></div>
+<div><label class="df-label">What the check unlocks</label><textarea id="f_use" class="df-input" rows="3" placeholder="Two contract engineers for six months to clear the enterprise integration backlog."></textarea><div id="e_use" class="df-err"></div></div>
+</div>
+
+<div style="display:flex;gap:10px;margin-top:24px;align-items:center">
+<button id="backBtn" style="display:none;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:14px 18px;border-radius:2px;font-size:15px;cursor:pointer">Back</button>
+<button id="nextBtn" class="btn-next" style="flex:1;background:var(--clay);border:none;color:#FFFFFF;padding:14px 18px;border-radius:2px;font-size:15px;font-weight:500;cursor:pointer">Continue</button>
+<div style="font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.4)">No deck</div>
+</div>
+</div>
+
+<div id="applySubmittedPanel" style="display:none;padding:20px 0">
+<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">Application received</div>
+<div style="font-family:var(--serif);font-size:38px;line-height:1.1;margin-top:12px">Thanks, <span id="thanksName"></span>.</div>
+<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">A GP reads this within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job — evenings and weekends included.</p>
+<button id="resetFormBtn" style="margin-top:22px;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:12px 18px;border-radius:2px;font-size:14.5px;cursor:pointer">Submit another</button>
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+<section id="community" style="padding:118px 32px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">07 — The Team &amp; The Network</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-top:44px;align-items:start">
+<div>
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.8vw,54px);line-height:1.05;letter-spacing:-.02em">A check is the smallest thing <span style="font-style:italic;color:var(--clay)">we give you.</span></h2>
+<p style="font-size:18px;line-height:1.55;color:var(--mut);margin-top:22px;max-width:32em;text-wrap:pretty">FamiliaFund sits inside LaFamilia Foundation, a community of 1,000+ founders, operators, angels, and investors across FounderFamilia, VCFamilia, and AngelFamilia, with city chapters across 9 U.S. geographies and Mexico. It was built by and for Latine builders, and it's open to any domain expert who fits the profile.</p>
+<p style="font-size:18px;line-height:1.55;color:var(--mut);margin-top:16px;max-width:32em">Practically: when you need advice, a warm intro, a recommendation, or qualified leads, that request goes to a thousand vetted and committed community members that know you like <i>familia</i>.</p>
+<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:32px">
+<div style="background:var(--paper);padding:20px"><div style="font-family:var(--serif);font-size:34px;line-height:1">1,000+</div><div style="font-size:13px;color:var(--mut);margin-top:4px">Network members</div></div>
+<div style="background:var(--paper);padding:20px"><div style="font-family:var(--serif);font-size:34px;line-height:1">2021</div><div style="font-size:13px;color:var(--mut);margin-top:4px">Community founded</div></div>
+<div style="background:var(--paper);padding:20px"><div style="font-family:var(--serif);font-size:34px;line-height:1">9</div><div style="font-size:13px;color:var(--mut);margin-top:4px">U.S. city chapters, and growing</div></div>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:20px">
+<div style="display:grid;grid-template-columns:118px 1fr;gap:22px;padding:24px;border:1px solid var(--rule);background:var(--paper)">
+<div style="aspect-ratio:1;border-radius:2px;overflow:hidden"><img src="../images/cheryl-campos.png" alt="Cheryl Campos" style="width:100%;height:100%;object-fit:cover;object-position:center 15%"></div>
+<div><h3 style="font-family:var(--serif);font-size:26px;font-weight:400">Cheryl Campos</h3><div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay);margin-top:6px">General Partner</div><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:10px">Cofounder &amp; CEO of LaFamilia Foundation. Previously Head of Venture Growth &amp; Partnerships at Republic — employee #10 through unicorn. Lightspeed Scout. Harvard BA, Stanford GSB MBA.</p><a href="mailto:cheryl@familiafund.vc" style="display:inline-block;font-family:var(--mono);font-size:11.5px;margin-top:10px">cheryl@familiafund.vc</a></div>
+</div>
+<div style="display:grid;grid-template-columns:118px 1fr;gap:22px;padding:24px;border:1px solid var(--rule);background:var(--paper)">
+<div style="aspect-ratio:1;border-radius:2px;overflow:hidden"><img src="../images/magda-guillen-swanson.png" alt="Magda Guillén Swanson" style="width: 100%; height: 100%; object-fit: cover; object-position: center 15%"></div>
+<div><h3 style="font-family:var(--serif);font-size:26px;font-weight:400">Magda Guillén Swanson</h3><div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--clay);margin-top:6px">General Partner</div><p style="font-size:14.5px;line-height:1.5;color:var(--mut);margin-top:10px">Fund structure, legal ops, and philanthropic capital. 15+ years across private equity, venture, and philanthropic finance. Former Innovation Lead at Vanguard Charitable. Harvard BA, LSE MSc.</p><a href="mailto:magda@familiafund.vc" style="display:inline-block;font-family:var(--mono);font-size:11.5px;margin-top:10px">magda@familiafund.vc</a></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="impact-teaser" style="padding:0 32px 118px">
+<div style="max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:40px;background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:36px 40px">
+<div>
+<div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay)">For funders &amp; partners</div>
+<h3 style="font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-top:10px;max-width:26em">Why the mission and the model are the same bet.</h3>
+</div>
+<a href="./FamiliaFund Impact.html" class="btn-impact" style="display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:16px 22px;border-radius:3px;white-space:nowrap">See the impact case <span>→</span></a>
+</div>
+</section>
+
+<section id="faq" style="padding:0 32px 118px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">08 — FAQ</div>
+<div style="display:grid;grid-template-columns:1fr 1.4fr;gap:70px;margin-top:44px;align-items:start">
+<h2 style="font-family:var(--serif);font-weight:400;font-size:clamp(34px,3.8vw,54px);line-height:1.05;letter-spacing:-.02em">The questions <span style="font-style:italic;color:var(--clay)">founders actually ask.</span></h2>
+<div>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">Do I have to quit my job?<span class="faq-plus" style="font-family:var(--mono);font-size:18px;color:var(--clay);transition:transform .18s">+</span></summary><p style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em">No, and we'd rather you didn't quit on our timeline. The instrument is built so income and equity can coexist, and your salary is what makes the low burn possible. We want founders that we back to go full-time when revenue makes that the obvious call, not when a term sheet forces it.</p></details>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">What happens in months when I earn less than the minimum income threshold?<span class="faq-plus" style="font-family: var(--mono); font-size: 18px; color: var(--clay); transition: transform 0.18s;">+</span></summary><div style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em"><p>Income is rarely smooth, and the Commitment is built for that. If the money you earn monthly from working drops below about $60,000 a year, you can ask to pause your payments for those months by letting us know. Paused months don't get added to what you owe. They just move your payments further out.</p>
+<p><br>One thing to know: if pausing pushes some of your payments past the 60-month mark, a small adjustment for inflation and actual costs applies to those later payments, so the original investment keeps its value while we carry it longer. It isn't a penalty, and most founders who finish within 60 months never see it. There's also a limit on how long you can pause, spelled out in your agreement, so nothing runs on forever.</p></div></details>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">How much equity do you take, and why does it shrink over time?</summary><p style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em">Our starting equity varies with the stage and profile of each deal, typically in the teens. As you contribute from future income, you buy down our stake to a low single-digit residual and keep the rest, with recovery capped at 1.5x. Those contributions recycle into the next cohort of founders.</p></details>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">Can I raise a seed round after this?<span class="faq-plus" style="font-family:var(--mono);font-size:18px;color:var(--clay);transition:transform .18s">+</span></summary><p style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em">Yes, and that's a good outcome for both of us. The Recoverable SAFE is designed to sit cleanly on a cap table ahead of a priced round, and we'll walk your prospective leads through it. Founders can use the 60-month runway specifically to reach a seed on far better terms than they'd get today.</p></details>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">Do I need to be Latine to apply?<span class="faq-plus" style="font-family:var(--mono);font-size:18px;color:var(--clay);transition:transform .18s">+</span></summary><p style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em">FamiliaFund was built by Latine builders and lives inside the LaFamilia community. The founder profile — domain depth, AI leverage, no institutional permission — is what we underwrite, and we welcome applications from anyone who fits it.</p></details>
+<details style="border-top:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">Is my employer a problem?<span class="faq-plus" style="font-family:var(--mono);font-size:18px;color:var(--clay);transition:transform .18s">+</span></summary><p style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em">Sometimes, and it's worth handling early. Bring it up on the first call. We'd rather solve it than discover it at signing.</p></details>
+<details style="border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)"><summary style="display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;cursor:pointer;font-size:17.5px;font-weight:500;list-style:none">Do you take a board seat or information rights?<span class="faq-plus" style="font-family:var(--mono);font-size:18px;color:var(--clay);transition:transform .18s">+</span></summary><div style="font-size:15.5px;line-height:1.6;color:var(--mut);padding:0 0 22px;max-width:40em"><span>No board seat, and no control rights over your company. We're impact-first, so instead we ask that you stay a visible, active part of the cohort: sharing your milestones and progress as you build, the launches, hires, raises, and wins. That's a condition of joining, not something we ask permission for each time.<br><br>Separately, the Founder Commitment is tied to your personal earned income. You self-report it once a year, and again within 30 days if it changes by 10% or more, and we may ask for documentation to confirm it. Your income stays confidential between you and the fund.</span></div></details>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="padding:70px 32px 40px;background:var(--ink);color:var(--paper)">
+<div style="max-width:1240px;margin:0 auto">
+<div style="display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.16)">
+<div><img src="../images/familiafund-logo-white.png" alt="FamiliaFund" style="height:34px;width:auto;object-fit:contain;display:block"><p style="font-size:15px;line-height:1.55;color:rgba(255,255,255,.65);margin-top:16px;max-width:26em">Capital for the side hustlers turning the AI labor-shift into generational wealth.</p></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)">Founders</div><a href="#fit" style="font-size:14.5px;color:rgba(255,255,255,.8)">Fit check</a><a href="#apply" style="font-size:14.5px;color:rgba(255,255,255,.8)">Apply</a><a href="#instrument" style="font-size:14.5px;color:rgba(255,255,255,.8)">The instrument</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)">Community</div><a href="#community" style="font-size:14.5px;color:rgba(255,255,255,.8)">LaFamilia</a><a href="https://lafamilia.beehiiv.com/" style="font-size:14.5px;color:rgba(255,255,255,.8)">Newsletter</a><a href="https://www.linkedin.com/company/lafamilia-foundation/" style="font-size:14.5px;color:rgba(255,255,255,.8)">LinkedIn</a></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)">Contact</div><a href="mailto:hola@familiafund.vc" style="font-size:14.5px;color:rgba(255,255,255,.8)">hola@familiafund.vc</a><a href="#faq" style="font-size:14.5px;color:rgba(255,255,255,.8)">FAQ</a></div>
+</div>
+<div style="display:flex;justify-content:space-between;gap:24px;padding-top:22px;font-family:var(--mono);font-size:10.5px;color:rgba(255,255,255,.45)"><span>© 2026 FamiliaFund. Terms illustrative; final terms per executed documents.</span><span>familiafund.vc</span></div>
+</div>
+</footer>
+
+<script>
+(function () {
+  const money = n => '$' + Math.round(n).toLocaleString('en-US');
+  const short = n => n >= 1000 ? '$' + (n / 1000).toFixed(n % 1000 === 0 ? 0 : 1) + 'K' : '$' + n;
+  const PROPS = { repaymentShare: 10, multiple: 1.5, mrrTrigger: 10000 };
+
+  // ---- Commitment simulator ----
+  const checkRange = document.getElementById('checkRange');
+  const mrrRange = document.getElementById('mrrRange');
+  const checkLabelEl = document.getElementById('checkLabel');
+  const mrrLabelEl = document.getElementById('mrrLabel');
+  const payLabelEl = document.getElementById('payLabel');
+  const monthsLabelEl = document.getElementById('monthsLabel');
+  const totalLabelEl = document.getElementById('totalLabel');
+  const equityLabelEl = document.getElementById('equityLabel');
+  const ratchetBarEl = document.getElementById('ratchetBar');
+  const simNoteEl = document.getElementById('simNote');
+
+  function updateSimulator() {
+    const check = +checkRange.value;
+    const mrr = +mrrRange.value;
+    const share = PROPS.repaymentShare / 100;
+    const mult = PROPS.multiple;
+    const trigger = PROPS.mrrTrigger;
+
+    const total = check * mult;
+    const pay = mrr >= trigger ? mrr * share : 0;
+    const rawMonths = pay > 0 ? Math.ceil(total / pay) : null;
+    const capped = rawMonths !== null && rawMonths > 57;
+    const paidBy60 = pay * 57;
+
+    checkLabelEl.textContent = short(check);
+    mrrLabelEl.textContent = money(mrr) + '/mo';
+    payLabelEl.textContent = pay > 0 ? money(pay) : '$0';
+    payLabelEl.style.color = pay > 0 ? '#FFFFFF' : '#00B993';
+    monthsLabelEl.textContent = pay === 0 ? '—' : capped ? '60+ mo' : (rawMonths + 3) + ' mo';
+    totalLabelEl.textContent = money(total);
+    equityLabelEl.textContent = pay > 0 ? '2.5% at payoff' : '15% held';
+    ratchetBarEl.style.width = pay > 0 ? Math.min(100, Math.round((Math.min(paidBy60, total) / total) * 100)) + '%' : '0%';
+    simNoteEl.textContent = pay === 0
+      ? 'Below the ' + short(trigger) + '/mo trigger nothing is owed — not deferred, not accrued. Our equity stays at 15% until repayment begins.'
+      : capped
+        ? 'At ' + money(mrr) + '/mo you would repay about ' + money(Math.min(paidBy60, total)) + ' by month 60 and the term ends there. Payments are ' + Math.round(share * 100) + '% of revenue in any month above ' + short(trigger) + ', after a 3-month grace period.'
+        : 'Payments are ' + Math.round(share * 100) + '% of revenue in any month above ' + short(trigger) + ', starting after the 3-month grace period. Grow faster and you finish sooner; a flat month costs you nothing.';
+  }
+  checkRange.addEventListener('input', updateSimulator);
+  mrrRange.addEventListener('input', updateSimulator);
+  updateSimulator();
+
+  // ---- Fit check ----
+  const FIT_KEYS = ['product', 'domain', 'employed', 'us', 'ai', 'lean'];
+  const fit = {};
+  const fitAnsweredEl = document.getElementById('fitAnswered');
+  const verdictKickerEl = document.getElementById('verdictKicker');
+  const verdictTitleEl = document.getElementById('verdictTitle');
+  const verdictBodyEl = document.getElementById('verdictBody');
+  const verdictPanelEl = document.getElementById('verdictPanel');
+  const verdictCtaEl = document.getElementById('verdictCta');
+
+  function applyBtnState(btn, sel) {
+    if (sel) { btn.style.border = '1px solid #16120F'; btn.style.background = '#16120F'; btn.style.color = '#FFFFFF'; }
+    else { btn.style.border = '1px solid rgba(22,18,15,.18)'; btn.style.background = 'transparent'; btn.style.color = 'rgba(22,18,15,.7)'; }
+  }
+
+  function updateFit() {
+    FIT_KEYS.forEach((k, i) => {
+      const n = i + 1;
+      applyBtnState(document.getElementById('y' + n), fit[k] === true);
+      applyBtnState(document.getElementById('n' + n), fit[k] === false);
+    });
+
+    const answered = FIT_KEYS.filter(k => fit[k] !== undefined).length;
+    const yes = FIT_KEYS.filter(k => fit[k] === true).length;
+    const hardFail = fit.product === false || fit.us === false;
+    fitAnsweredEl.textContent = answered + ' of 6 answered';
+
+    let v;
+    if (answered < 6) v = { k: 'Result', t: 'Answer all six for a read.', b: 'We score the same six signals internally based on two hard requirements and four judgment calls.', bg: '#FFFFFF', fg: '#16120F', cta: false };
+    else if (hardFail) v = { k: 'Not yet', t: 'One hard requirement is missing.', b: fit.product === false ? 'We fund working products with real users, not ideas or waitlists. Ship the thin version, get a handful of people using it weekly, and come back — that path usually takes a quarter, and the door stays open.' : 'The instrument requires a US entity. If you can form one, answer again — plenty of our founders incorporated after applying.', bg: '#FFFFFF', fg: '#16120F', cta: false };
+    else if (yes >= 5) v = { k: 'Strong fit', t: 'This is exactly the profile.', b: 'You clear both hard requirements and ' + yes + ' of 6 signals. Apply — most of what we would ask on a first call is in the three screens below.', bg: '#16120F', fg: '#FFFFFF', cta: true };
+    else v = { k: 'Worth a conversation', t: 'Promising, with one thing to talk through.', b: 'You clear the hard requirements and ' + yes + ' of 6 signals. The gaps are judgment calls, not blockers — apply and flag them in the last field so we address them directly.', bg: '#C2452D', fg: '#FFFFFF', cta: true };
+
+    verdictKickerEl.textContent = v.k;
+    verdictTitleEl.textContent = v.t;
+    verdictBodyEl.textContent = v.b;
+    verdictPanelEl.style.background = v.bg;
+    verdictPanelEl.style.color = v.fg;
+    verdictCtaEl.style.display = v.cta ? 'inline-block' : 'none';
+  }
+
+  FIT_KEYS.forEach((k, i) => {
+    const n = i + 1;
+    document.getElementById('y' + n).addEventListener('click', () => { fit[k] = true; updateFit(); });
+    document.getElementById('n' + n).addEventListener('click', () => { fit[k] = false; updateFit(); });
+  });
+  document.getElementById('fitReset').addEventListener('click', () => { FIT_KEYS.forEach(k => delete fit[k]); updateFit(); });
+  updateFit();
+
+  // ---- Apply form ----
+  const STEP_FIELDS = [
+    ['name', 'email', 'company', 'location'],
+    ['industry', 'url', 'expertise', 'ai'],
+    ['mrr', 'employed', 'team', 'use']
+  ];
+  const STEP_TITLES = ['Who you are', 'What you are building', 'Where you are today'];
+  const ALL_FIELDS = STEP_FIELDS.flat();
+
+  const form = {};
+  const errors = {};
+  let step = 1;
+
+  const formPanel = document.getElementById('applyFormPanel');
+  const submittedPanel = document.getElementById('applySubmittedPanel');
+  const stepTitleEl = document.getElementById('stepTitle');
+  const stepIndicatorEl = document.getElementById('stepIndicator');
+  const bar1 = document.getElementById('bar1');
+  const bar2 = document.getElementById('bar2');
+  const bar3 = document.getElementById('bar3');
+  const backBtn = document.getElementById('backBtn');
+  const nextBtn = document.getElementById('nextBtn');
+  const thanksNameEl = document.getElementById('thanksName');
+  const thanksEmailEl = document.getElementById('thanksEmail');
+
+  ALL_FIELDS.forEach(k => {
+    const input = document.getElementById('f_' + k);
+    input.addEventListener('input', e => {
+      form[k] = e.target.value;
+      errors[k] = null;
+      renderErrors();
+    });
+  });
+
+  function validateStep() {
+    const errs = {};
+    STEP_FIELDS[step - 1].forEach(k => {
+      const v = (form[k] || '').trim();
+      if (!v) errs[k] = 'Required';
+      else if (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) errs[k] = 'Enter a valid email';
+      else if (k === 'url' && !/\./.test(v)) errs[k] = 'Enter a link we can open';
+    });
+    STEP_FIELDS[step - 1].forEach(k => { errors[k] = errs[k] || null; });
+    renderErrors();
+    return Object.keys(errs).length === 0;
+  }
+
+  function renderErrors() {
+    ALL_FIELDS.forEach(k => {
+      const input = document.getElementById('f_' + k);
+      const err = document.getElementById('e_' + k);
+      input.style.borderColor = errors[k] ? '#E8705A' : 'rgba(255,255,255,.22)';
+      err.textContent = errors[k] || '';
+      err.style.display = errors[k] ? 'block' : 'none';
+    });
+  }
+
+  function renderStep() {
+    [1, 2, 3].forEach(s => {
+      document.getElementById('step' + s + 'Fields').style.display = (s === step) ? 'flex' : 'none';
+    });
+    stepTitleEl.textContent = STEP_TITLES[step - 1];
+    stepIndicatorEl.textContent = 'Step ' + step + ' / 3';
+    bar1.style.background = '#00B993';
+    bar2.style.background = step >= 2 ? '#00B993' : 'rgba(255,255,255,.18)';
+    bar3.style.background = step >= 3 ? '#00B993' : 'rgba(255,255,255,.18)';
+    backBtn.style.display = step > 1 ? 'inline-block' : 'none';
+    nextBtn.textContent = step === 3 ? 'Submit application' : 'Continue';
+    renderErrors();
+  }
+
+  backBtn.addEventListener('click', () => {
+    step = Math.max(1, step - 1);
+    ALL_FIELDS.forEach(k => { errors[k] = null; });
+    renderStep();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    if (!validateStep()) return;
+    if (step === 3) {
+      const firstName = (form.name || '').trim().split(' ')[0];
+      thanksNameEl.textContent = firstName;
+      thanksEmailEl.textContent = form.email || '';
+      formPanel.style.display = 'none';
+      submittedPanel.style.display = 'block';
+    } else {
+      step += 1;
+      renderStep();
+    }
+  });
+
+  document.getElementById('resetFormBtn').addEventListener('click', () => {
+    step = 1;
+    ALL_FIELDS.forEach(k => {
+      form[k] = '';
+      errors[k] = null;
+      document.getElementById('f_' + k).value = '';
+    });
+    formPanel.style.display = 'block';
+    submittedPanel.style.display = 'none';
+    renderStep();
+  });
+
+  renderStep();
+})();
+</script>
+
+</body>
+</html>

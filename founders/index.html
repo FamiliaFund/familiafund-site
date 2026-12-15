@@ -134,7 +134,7 @@ textarea.df-input{resize:vertical}
 </div>
 <p id="simNote" style="font-size:13px;line-height:1.55;color:rgba(255,255,255,.6);margin-top:18px"></p>
 <div style="margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)">
-<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)"><span>Equity ratchet 15% → 2.5%</span><span id="equityLabel"></span></div>
+<div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.5)"><span>Equity ratchet: 10% max → 2.5%</span><span id="equityLabel"></span></div>
 <div style="height:6px;border-radius:3px;background:rgba(255,255,255,.14);margin-top:10px;overflow:hidden"><div id="ratchetBar" style="height:100%;background:#00B993;width:0%"></div></div>
 </div>
 </div>
@@ -322,16 +322,6 @@ textarea.df-input{resize:vertical}
 </div>
 </section>
 
-<section id="impact-teaser" style="padding:0 32px 118px">
-<div style="max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:40px;background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:36px 40px">
-<div>
-<div style="font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay)">For funders &amp; partners</div>
-<h3 style="font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.1;margin-top:10px;max-width:26em">Why the mission and the model are the same bet.</h3>
-</div>
-<a href="/" class="btn-impact" style="display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:16px 22px;border-radius:3px;white-space:nowrap">See the impact case <span>→</span></a>
-</div>
-</section>
-
 <section id="faq" style="padding:0 32px 118px">
 <div style="max-width:1240px;margin:0 auto">
 <div style="font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);padding-bottom:22px;border-bottom:1px solid var(--rule)">08 — FAQ</div>
@@ -399,10 +389,10 @@ textarea.df-input{resize:vertical}
     payLabelEl.style.color = pay > 0 ? '#FFFFFF' : '#00B993';
     monthsLabelEl.textContent = pay === 0 ? '—' : capped ? '60+ mo' : (rawMonths + 3) + ' mo';
     totalLabelEl.textContent = money(total);
-    equityLabelEl.textContent = pay > 0 ? '2.5% at payoff' : '15% held';
+    equityLabelEl.textContent = pay > 0 ? '2.5% at payoff' : 'Up to 10% held';
     ratchetBarEl.style.width = pay > 0 ? Math.min(100, Math.round((Math.min(paidBy60, total) / total) * 100)) + '%' : '0%';
     simNoteEl.textContent = pay === 0
-      ? 'Below the ' + short(trigger) + '/mo trigger nothing is owed — not deferred, not accrued. Our equity stays at 15% until repayment begins.'
+      ? 'Below the ' + short(trigger) + '/mo trigger nothing is owed: not deferred, not accrued. Our equity stays at 10% or less until repayment begins.'
       : capped
         ? 'At ' + money(mrr) + '/mo you would repay about ' + money(Math.min(paidBy60, total)) + ' by month 60 and the term ends there. Payments are ' + Math.round(share * 100) + '% of revenue in any month above ' + short(trigger) + ', after a 3-month grace period.'
         : 'Payments are ' + Math.round(share * 100) + '% of revenue in any month above ' + short(trigger) + ', starting after the 3-month grace period. Grow faster and you finish sooner; a flat month costs you nothing.';

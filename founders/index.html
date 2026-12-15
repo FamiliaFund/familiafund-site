@@ -277,15 +277,15 @@ textarea.df-input{resize:vertical}
 
 <div style="display:flex;gap:10px;margin-top:24px;align-items:center">
 <button id="backBtn" style="display:none;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:14px 18px;border-radius:2px;font-size:15px;cursor:pointer">Back</button>
-<button id="nextBtn" class="btn-next" style="flex:1;background:var(--clay);border:none;color:#FFFFFF;padding:14px 18px;border-radius:2px;font-size:15px;font-weight:500;cursor:pointer">Continue</button>
+<button id="nextBtn" class="btn-next" style="flex:1;background:var(--clay);border:none;color:#FFFFFF;padding:14px 18px;border-radius:2px;font-size:15px;font-weight:500;cursor:pointer">Continue</button><div id="sbError" style="display:none;margin-top:12px;font-size:14px;color:#FFB4A2">That did not go through. Try again, or email us at <a href="mailto:hola@familiafund.vc">hola@familiafund.vc</a>.</div>
 <div style="font-family:var(--mono);font-size:10px;color:rgba(255,255,255,.4)">No deck</div>
 </div>
 </div>
 
 <div id="applySubmittedPanel" style="display:none;padding:20px 0">
-<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">One last step</div>
+<div style="font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#00B993">You&#39;re on the list</div>
 <div style="font-family:var(--serif);font-size:38px;line-height:1.1;margin-top:12px">Thanks, <span id="thanksName"></span>.</div>
-<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">Your email app just opened with your application to hola@familiafund.vc. Hit send to finish. If it did not open, email us at hola@familiafund.vc. Once it arrives, a GP reads it within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job, evenings and weekends included.</p>
+<p style="font-size:16px;line-height:1.6;color:rgba(255,255,255,.75);margin-top:12px">A GP reads it within five business days and replies to <span id="thanksEmail" style="color:#00B993"></span> either way. If we move forward, the first call gets scheduled around your job, evenings and weekends included.</p>
 <button id="resetFormBtn" style="margin-top:22px;background:none;border:1px solid rgba(255,255,255,.28);color:#FFFFFF;padding:12px 18px;border-radius:2px;font-size:14.5px;cursor:pointer">Submit another</button>
 </div>
 
@@ -540,10 +540,27 @@ textarea.df-input{resize:vertical}
   nextBtn.addEventListener('click', () => {
     if (!validateStep()) return;
     if (step === 3) {
-      const LABELS = {name:'Name',email:'Email',company:'Company',location:'Location',industry:'Industry',url:'Website',expertise:'Expertise',ai:'AI use',mrr:'MRR',employed:'Employed',team:'Team',use:'Use of funds'};
-      const bodyTxt = ALL_FIELDS.map(k => (LABELS[k] || k) + ': ' + (form[k] || '')).join('\n');
-      const subj = 'FamiliaFund founder application: ' + (form.company || form.name || '');
-      window.location.href = 'mailto:hola@familiafund.vc?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(bodyTxt);
+      const SB_URL = 'https://fcuzlcmejwyoejleokns.supabase.co/rest/v1/founder_waitlist';
+      const SB_KEY = 'sb_publishable_XiWkia2fev09x1K06EXy-w_eRNmLgmP';
+      const row = {source: 'familiafund.vc/founders'};
+      ALL_FIELDS.forEach(k => { row[k === 'use' ? 'use_of_funds' : k] = (form[k] || '').trim(); });
+      const errBox = document.getElementById('sbError');
+      if (errBox) errBox.style.display = 'none';
+      nextBtn.disabled = true; nextBtn.textContent = 'Sending...';
+      fetch(SB_URL, {method: 'POST', headers: {'apikey': SB_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal'}, body: JSON.stringify(row)})
+        .then(r => { if (!r.ok) throw new Error(String(r.status)); })
+        .then(() => {
+          nextBtn.disabled = false; nextBtn.textContent = 'Join the waitlist';
+          thanksNameEl.textContent = (form.name || '').trim().split(' ')[0];
+          thanksEmailEl.textContent = form.email || '';
+          formPanel.style.display = 'none';
+          submittedPanel.style.display = 'block';
+        })
+        .catch(() => {
+          nextBtn.disabled = false; nextBtn.textContent = 'Join the waitlist';
+          if (errBox) errBox.style.display = 'block';
+        });
+      return;
       const firstName = (form.name || '').trim().split(' ')[0];
       thanksNameEl.textContent = firstName;
       thanksEmailEl.textContent = form.email || '';

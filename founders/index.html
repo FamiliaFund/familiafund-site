@@ -282,6 +282,7 @@ textarea.df-input{resize:vertical}
 <div><label class="df-label">Current day job or income source</label><input id="f_employed" class="df-input" placeholder="Director of RCM, Ridgeline Dental — still full-time"><div id="e_employed" class="df-err"></div></div>
 <div><label class="df-label">Team today</label><input id="f_team" class="df-input" placeholder="Me plus one part-time engineer"><div id="e_team" class="df-err"></div></div>
 <div><label class="df-label">What the check unlocks</label><textarea id="f_use" class="df-input" rows="3" placeholder="Two contract engineers for six months to clear the enterprise integration backlog."></textarea><div id="e_use" class="df-err"></div></div>
+<div><label class="df-label">How did you find us? <span style="opacity:.6;font-weight:400">(optional)</span></label><input id="f_found" class="df-input" maxlength="300" placeholder="e.g. Instagram, a friend, a LaFamilia event"><div id="e_found" class="df-err"></div></div>
 </div>
 
 <div style="display:flex;gap:10px;margin-top:24px;align-items:center">
@@ -464,7 +465,7 @@ textarea.df-input{resize:vertical}
   const STEP_FIELDS = [
     ['name', 'email', 'company', 'location'],
     ['industry', 'url', 'expertise', 'ai'],
-    ['mrr', 'employed', 'team', 'use']
+    ['mrr', 'employed', 'team', 'use', 'found']
   ];
   const STEP_TITLES = ['Who you are', 'What you are building', 'Where you are today'];
   const ALL_FIELDS = STEP_FIELDS.flat();
@@ -498,7 +499,7 @@ textarea.df-input{resize:vertical}
     const errs = {};
     STEP_FIELDS[step - 1].forEach(k => {
       const v = (form[k] || '').trim();
-      if (!v) errs[k] = 'Required';
+      if (!v && k !== 'found') errs[k] = 'Required';
       else if (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) errs[k] = 'Enter a valid email';
       else if (k === 'url' && !/\./.test(v)) errs[k] = 'Enter a link we can open';
     });

@@ -1,0 +1,14 @@
+# FamiliaFund
+
+> FamiliaFund offers flexible, income-based capital ($25K to $100K) to Latine founders building companies on nights and weekends, often while keeping a full-time job. It is a charitable program of LaFamilia Foundation. The fund is still raising; there is no application date yet, and founders can join a waitlist.
+
+## For founders
+- [Founders page](https://familiafund.vc/founders/): how flexible capital works, a payment calculator, the process, FAQ and the waitlist form.
+- How it works: up to $100K; nothing owed for the first 3 months; then 10% of monthly income in months above about $5,000, with lower months deferred without penalty; payments stop at 1.5x the check; the fund's small equity stake shrinks with every payment. No personal guarantee and no collateral.
+- Process: join the waitlist (2 minutes), two calls with a general partner, and a yes or a specific no in three weeks or less once a cohort opens.
+
+## For investors and donors
+- [Investors page](https://familiafund.vc/investors/): how donor capital recycles to fund more than one founder.
+
+## Contact
+- hola@familiafund.vc

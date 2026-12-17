@@ -42,6 +42,8 @@ details[open] .faq-plus{transform:rotate(45deg)}
 .df-input{width:100%;padding:13px 14px;border-radius:2px;background:rgba(255,255,255,.06);color:#FFFFFF;font-size:15px;font-family:inherit;outline:none;border:1px solid rgba(255,255,255,.22)}
 .df-input::placeholder{color:rgba(255,255,255,.35)}
 textarea.df-input{resize:vertical}
+select.df-input{cursor:pointer}
+select.df-input option{color:#111;background:#fff}
 .df-err{font-family:var(--mono);font-size:10.5px;color:#00B993;margin-top:6px;display:none}
 </style>
 <style id="mobile">
@@ -277,12 +279,17 @@ textarea.df-input{resize:vertical}
 <div><label class="df-label">Full name</label><input id="f_name" class="df-input" placeholder="Ana Reyes"><div id="e_name" class="df-err"></div></div>
 <div><label class="df-label">Email</label><input id="f_email" class="df-input" placeholder="you@company.com"><div id="e_email" class="df-err"></div></div>
 <div><label class="df-label">Company or product name</label><input id="f_company" class="df-input" placeholder="Clinica OS"><div id="e_company" class="df-err"></div></div>
+<div><label class="df-label">What are you building?</label><select id="f_org_type" class="df-input"><option value="">Choose one</option><option value="A company (startup or small business)">A company (startup or small business)</option><option value="An agency, consultancy or services firm">An agency, consultancy or services firm</option><option value="A fund or investment firm">A fund or investment firm</option><option value="Something else">Something else</option></select><div id="e_org_type" class="df-err"></div></div>
+<div id="w_org_type_other" style="display:none"><label class="df-label">Tell us what it is</label><input id="f_org_type_other" class="df-input" maxlength="100" placeholder="e.g. a nonprofit, a creator business"><div id="e_org_type_other" class="df-err"></div></div>
 <div><label class="df-label">Where you are based</label><input id="f_location" class="df-input" placeholder="San Antonio, TX"><div id="e_location" class="df-err"></div></div>
 </div>
 
 <div id="step2Fields" style="display:none;flex-direction:column;gap:16px">
 <div><label class="df-label">Industry you are rebuilding</label><input id="f_industry" class="df-input" placeholder="Dental revenue cycle"><div id="e_industry" class="df-err"></div></div>
 <div><label class="df-label">Live product link</label><input id="f_url" class="df-input" placeholder="https://"><div id="e_url" class="df-err"></div></div>
+<div><label class="df-label">Where is your product today?</label><select id="f_product_stage" class="df-input"><option value="">Choose one</option><option value="Pre-product (no MVP yet)">Pre-product (no MVP yet)</option><option value="Pre-product with LOIs or pilots">Pre-product with LOIs or pilots</option><option value="MVP launched">MVP launched</option><option value="Live product with users or customers">Live product with users or customers</option></select><div id="e_product_stage" class="df-err"></div></div>
+<div><label class="df-label">Is your company incorporated?</label><select id="f_incorporated" class="df-input"><option value="">Choose one</option><option value="Yes, Delaware C-Corp">Yes, Delaware C-Corp</option><option value="Yes, C-Corp in another state">Yes, C-Corp in another state</option><option value="Yes, LLC">Yes, LLC</option><option value="Not yet, but we can form a US company">Not yet, but we can form a US company</option><option value="Only registered outside the US">Only registered outside the US</option></select><div id="e_incorporated" class="df-err"></div></div>
+<div id="w_incorporation_state" style="display:none"><label class="df-label">Which state?</label><input id="f_incorporation_state" class="df-input" maxlength="100" placeholder="e.g. Delaware"><div id="e_incorporation_state" class="df-err"></div></div>
 <div><label class="df-label">Why you specifically</label><textarea id="f_expertise" class="df-input" rows="3" placeholder="Nine years running billing ops for a 40-clinic group. I have personally fought every claim denial this product handles."></textarea><div id="e_expertise" class="df-err"></div></div>
 <div><label class="df-label">How AI does real work in the build</label><textarea id="f_ai" class="df-input" rows="3" placeholder="The claim-scrub rules are AI-written and AI-reviewed; one engineer maintains what used to take six."></textarea><div id="e_ai" class="df-err"></div></div>
 </div>
@@ -290,7 +297,10 @@ textarea.df-input{resize:vertical}
 <div id="step3Fields" style="display:none;flex-direction:column;gap:16px">
 <div><label class="df-label">Current monthly revenue</label><input id="f_mrr" class="df-input" placeholder="e.g. $4,200 across 11 clinics"><div id="e_mrr" class="df-err"></div></div>
 <div><label class="df-label">Current day job or income source</label><input id="f_employed" class="df-input" placeholder="Director of RCM, Ridgeline Dental — still full-time"><div id="e_employed" class="df-err"></div></div>
-<div><label class="df-label">Team today</label><input id="f_team" class="df-input" placeholder="Me plus one part-time engineer"><div id="e_team" class="df-err"></div></div>
+<div><label class="df-label">Who's building the company?</label><select id="f_founders" class="df-input"><option value="">Choose one</option><option value="Just me, part time">Just me, part time</option><option value="Just me, full time">Just me, full time</option><option value="Me and co-founders, all part time">Me and co-founders, all part time</option><option value="Me and co-founders, at least one of us full time">Me and co-founders, at least one of us full time</option></select><div style="font-size:12.5px;color:rgba(255,255,255,.5);margin-top:6px">Full time means this is your main job.</div><div id="e_founders" class="df-err"></div></div>
+<div><label class="df-label">Are you raising money right now?</label><select id="f_raising_status" class="df-input"><option value="">Choose one</option><option value="We're actively fundraising right now">We're actively fundraising right now</option><option value="We're planning to raise in the next 6 months">We're planning to raise in the next 6 months</option><option value="We're exploring fundraising but haven't set a timeline">We're exploring fundraising but haven't set a timeline</option><option value="We're bootstrapping / not planning to raise soon">We're bootstrapping / not planning to raise soon</option><option value="Recently closed a round / not planning to raise in the next 12 to 18 months">Recently closed a round / not planning to raise in the next 12 to 18 months</option></select><div id="e_raising_status" class="df-err"></div></div>
+<div id="w_raise_amount" style="display:none"><label class="df-label">How much are you raising?</label><input id="f_raise_amount" class="df-input" maxlength="100" placeholder="e.g. $500K"><div id="e_raise_amount" class="df-err"></div></div>
+<div id="w_raise_terms" style="display:none"><label class="df-label">On what terms?</label><select id="f_raise_terms" class="df-input"><option value="">Choose one</option><option value="Priced Equity">Priced Equity</option><option value="SAFE">SAFE</option><option value="Convertible Note">Convertible Note</option><option value="Other">Other</option></select><div id="e_raise_terms" class="df-err"></div></div>
 <div><label class="df-label">What the check unlocks</label><textarea id="f_use" class="df-input" rows="3" placeholder="Two contract engineers for six months to clear the enterprise integration backlog."></textarea><div id="e_use" class="df-err"></div></div>
 <div><label class="df-label">How did you find us? <span style="opacity:.6;font-weight:400">(optional)</span></label><input id="f_found" class="df-input" maxlength="300" placeholder="e.g. Instagram, a friend, a LaFamilia event"><div id="e_found" class="df-err"></div></div>
 </div>
@@ -473,10 +483,21 @@ textarea.df-input{resize:vertical}
 
   // ---- Apply form ----
   const STEP_FIELDS = [
-    ['name', 'email', 'company', 'location'],
-    ['industry', 'url', 'expertise', 'ai'],
-    ['mrr', 'employed', 'team', 'use', 'found']
+    ['name', 'email', 'company', 'org_type', 'org_type_other', 'location'],
+    ['industry', 'url', 'product_stage', 'incorporated', 'incorporation_state', 'expertise', 'ai'],
+    ['mrr', 'employed', 'founders', 'raising_status', 'raise_amount', 'raise_terms', 'use', 'found']
   ];
+  const RAISING = ["We're actively fundraising right now", "We're planning to raise in the next 6 months"];
+  const COND = {
+    org_type_other: () => form.org_type === 'Something else',
+    incorporation_state: () => (form.incorporated || '').indexOf('Yes') === 0,
+    raise_amount: () => RAISING.indexOf(form.raising_status) > -1,
+    raise_terms: () => RAISING.indexOf(form.raising_status) > -1
+  };
+  const isShown = k => !COND[k] || COND[k]();
+  function renderConditional() {
+    Object.keys(COND).forEach(k => { document.getElementById('w_' + k).style.display = COND[k]() ? 'block' : 'none'; });
+  }
   const STEP_TITLES = ['Who you are', 'What you are building', 'Where you are today'];
   const ALL_FIELDS = STEP_FIELDS.flat();
 
@@ -498,17 +519,21 @@ textarea.df-input{resize:vertical}
 
   ALL_FIELDS.forEach(k => {
     const input = document.getElementById('f_' + k);
-    input.addEventListener('input', e => {
+    const onChange = e => {
       form[k] = e.target.value;
       errors[k] = null;
+      renderConditional();
       renderErrors();
-    });
+    };
+    input.addEventListener('input', onChange);
+    input.addEventListener('change', onChange);
   });
 
   function validateStep() {
     const errs = {};
     STEP_FIELDS[step - 1].forEach(k => {
       const v = (form[k] || '').trim();
+      if (!isShown(k)) return;
       if (!v && k !== 'found') errs[k] = 'Required';
       else if (k === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) errs[k] = 'Enter a valid email';
       else if (k === 'url' && !/\./.test(v)) errs[k] = 'Enter a link we can open';
@@ -532,6 +557,7 @@ textarea.df-input{resize:vertical}
     [1, 2, 3].forEach(s => {
       document.getElementById('step' + s + 'Fields').style.display = (s === step) ? 'flex' : 'none';
     });
+    renderConditional();
     stepTitleEl.textContent = STEP_TITLES[step - 1];
     stepIndicatorEl.textContent = 'Step ' + step + ' / 3';
     bar1.style.background = '#00B993';
@@ -554,7 +580,7 @@ textarea.df-input{resize:vertical}
       const SB_URL = 'https://fcuzlcmejwyoejleokns.supabase.co/rest/v1/founder_waitlist';
       const SB_KEY = 'sb_publishable_XiWkia2fev09x1K06EXy-w_eRNmLgmP';
       const row = {source: 'familiafund.vc/founders'};
-      ALL_FIELDS.forEach(k => { row[k === 'use' ? 'use_of_funds' : k] = (form[k] || '').trim(); });
+      ALL_FIELDS.forEach(k => { const v = isShown(k) ? (form[k] || '').trim() : ''; row[k === 'use' ? 'use_of_funds' : k] = v || null; });
       const errBox = document.getElementById('sbError');
       if (errBox) errBox.style.display = 'none';
       nextBtn.disabled = true; nextBtn.textContent = 'Sending...';
